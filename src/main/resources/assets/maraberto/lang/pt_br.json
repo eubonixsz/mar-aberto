@@ -1,0 +1,23 @@
+{
+  "itemGroup.maraberto": "Mar Aberto",
+  "item.maraberto.fruta_brasa": "Fruta Brasa",
+  "item.maraberto.fruta_geada": "Fruta Geada",
+  "item.maraberto.fruta_abismo": "Fruta Abismo",
+  "item.maraberto.soldado_naval_spawn_egg": "Ovo de Spawn de Soldado Naval",
+  "item.maraberto.almirante_spawn_egg": "Ovo de Spawn de Almirante",
+  "entity.maraberto.soldado_naval": "Soldado Naval",
+  "entity.maraberto.almirante": "Almirante",
+  "power.maraberto.brasa": "Brasa",
+  "power.maraberto.geada": "Geada",
+  "power.maraberto.abismo": "Abismo",
+  "tooltip.maraberto.fruit": "Coma para ganhar um poder. Só dá pra ter um!",
+  "tooltip.maraberto.brasa": "Poder: lança bolas de fogo (tecla R)",
+  "tooltip.maraberto.geada": "Poder: congela inimigos e a água ao redor (tecla R)",
+  "tooltip.maraberto.abismo": "Poder: puxa todo mundo por perto (tecla R)",
+  "message.maraberto.got_power": "Você ganhou o poder: %s! Aperte R para usar.",
+  "message.maraberto.already_has_power": "Seu corpo não aguenta outra fruta!",
+  "message.maraberto.no_power": "Você não tem poder nenhum. Coma uma fruta!",
+  "message.maraberto.cooldown": "Poder recarregando...",
+  "key.maraberto.use_power": "Usar poder da fruta",
+  "key.categories.maraberto": "Mar Aberto"
+}

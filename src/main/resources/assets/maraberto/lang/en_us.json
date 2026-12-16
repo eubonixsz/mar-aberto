@@ -1,0 +1,23 @@
+{
+  "itemGroup.maraberto": "Open Sea",
+  "item.maraberto.fruta_brasa": "Ember Fruit",
+  "item.maraberto.fruta_geada": "Frost Fruit",
+  "item.maraberto.fruta_abismo": "Abyss Fruit",
+  "item.maraberto.soldado_naval_spawn_egg": "Naval Soldier Spawn Egg",
+  "item.maraberto.almirante_spawn_egg": "Admiral Spawn Egg",
+  "entity.maraberto.soldado_naval": "Naval Soldier",
+  "entity.maraberto.almirante": "Admiral",
+  "power.maraberto.brasa": "Ember",
+  "power.maraberto.geada": "Frost",
+  "power.maraberto.abismo": "Abyss",
+  "tooltip.maraberto.fruit": "Eat to gain a power. You can only have one!",
+  "tooltip.maraberto.brasa": "Power: shoots fireballs (R key)",
+  "tooltip.maraberto.geada": "Power: freezes enemies and nearby water (R key)",
+  "tooltip.maraberto.abismo": "Power: pulls everything nearby toward you (R key)",
+  "message.maraberto.got_power": "You gained the power: %s! Press R to use it.",
+  "message.maraberto.already_has_power": "Your body can't take another fruit!",
+  "message.maraberto.no_power": "You have no power. Eat a fruit!",
+  "message.maraberto.cooldown": "Power recharging...",
+  "key.maraberto.use_power": "Use fruit power",
+  "key.categories.maraberto": "Open Sea"
+}
