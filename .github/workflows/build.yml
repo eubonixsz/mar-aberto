@@ -14,9 +14,14 @@ jobs:
           distribution: temurin
           java-version: 17
       - uses: gradle/actions/setup-gradle@v4
-      - run: chmod +x gradlew
-      - run: ./gradlew build
+        with:
+          gradle-version: '8.8'
+      - name: Achar a pasta do projeto
+        run: echo "PROJ=$(dirname "$(find . -name build.gradle -not -path './.git/*' | head -1)")" >> "$GITHUB_ENV"
+      - name: Compilar
+        run: gradle build
+        working-directory: ${{ env.PROJ }}
       - uses: actions/upload-artifact@v4
         with:
           name: maraberto-jar
-          path: build/libs/maraberto-1.0.jar
+          path: ${{ env.PROJ }}/build/libs/maraberto-1.0.jar
